@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menteora — Privacy Policy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #FAFAF8;
+            --text: #1A1A1A;
+            --text-secondary: #6B6B6B;
+            --accent: #2D6A4F;
+            --accent-light: #E8F5EE;
+            --border: #E5E5E0;
+            --card-bg: #FFFFFF;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'DM Sans', -apple-system, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            font-size: 16px;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 60px 24px 100px;
+        }
+
+        header {
+            margin-bottom: 48px;
+            padding-bottom: 32px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .logo {
+            font-family: 'DM Serif Display', serif;
+            font-size: 28px;
+            color: var(--accent);
+            margin-bottom: 8px;
+        }
+
+        .logo span {
+            opacity: 0.4;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 14px;
+            font-weight: 500;
+            margin-left: 12px;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .effective-date {
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+
+        nav {
+            display: flex;
+            gap: 24px;
+            margin-top: 20px;
+        }
+
+        nav a {
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--accent);
+            text-decoration: none;
+            padding-bottom: 2px;
+            border-bottom: 1.5px solid transparent;
+            transition: border-color 0.2s;
+        }
+
+        nav a:hover, nav a.active {
+            border-bottom-color: var(--accent);
+        }
+
+        h1 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 36px;
+            font-weight: 400;
+            margin-bottom: 16px;
+            line-height: 1.2;
+        }
+
+        .intro {
+            font-size: 17px;
+            color: var(--text-secondary);
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 22px;
+            font-weight: 400;
+            margin: 40px 0 16px;
+            color: var(--text);
+        }
+
+        h2:first-of-type {
+            margin-top: 0;
+        }
+
+        p {
+            margin-bottom: 14px;
+        }
+
+        ul {
+            margin: 8px 0 14px 20px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        .highlight-box {
+            background: var(--accent-light);
+            border-left: 3px solid var(--accent);
+            padding: 16px 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 20px 0;
+            font-size: 15px;
+        }
+
+        .section {
+            margin-bottom: 32px;
+        }
+
+        .contact-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin-top: 24px;
+        }
+
+        .contact-card p {
+            margin-bottom: 6px;
+            font-size: 15px;
+        }
+
+        .page { display: none; }
+        .page.active { display: block; }
+
+        footer {
+            margin-top: 60px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            font-size: 13px;
+            color: var(--text-secondary);
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 32px 16px 60px; }
+            h1 { font-size: 28px; }
+            h2 { font-size: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">Menteora <span>for runners</span></div>
+            <nav>
+                <a href="#" class="active" onclick="showPage('privacy', this); return false;">Privacy Policy</a>
+                <a href="#" onclick="showPage('terms', this); return false;">Terms of Service</a>
+            </nav>
+        </header>
+
+        <!-- PRIVACY POLICY -->
+        <div id="privacy" class="page active">
+            <h1>Privacy Policy</h1>
+            <p class="effective-date">Effective date: March 16, 2026</p>
+            <p class="intro">Menteora is a Telegram bot that helps runners assess their mental readiness for training. This policy explains what data we collect, why, and how we protect it.</p>
+
+            <div class="section">
+                <h2>1. Who We Are</h2>
+                <p>Menteora is operated by Sergei Vesnin (sole proprietor), based in Pančevo, Serbia. When this policy says "we", "us", or "our", it refers to the Menteora service and its operator.</p>
+            </div>
+
+            <div class="section">
+                <h2>2. Data We Collect</h2>
+                <p>We collect only what is necessary to provide the service:</p>
+
+                <p><strong>Account data</strong> — your Telegram user ID, first name, and username (provided by Telegram when you start the bot). We do not have access to your phone number or Telegram contacts.</p>
+
+                <p><strong>Check-in data</strong> — your daily self-reported answers: sleep quality, wellbeing, motivation, stress level, muscle soreness, mood, training details (type, RPE), and optional free-text notes.</p>
+
+                <p><strong>Psychological assessments</strong> — results of validated scales you complete voluntarily: PSS-10 (Perceived Stress Scale) and Holmes-Rahe Life Events Inventory.</p>
+
+                <p><strong>Garmin health data</strong> (optional) — if you choose to connect your Garmin account, we access: Body Battery, sleep score, HRV (Heart Rate Variability), resting heart rate, stress level, and Training Readiness. This data is fetched from the Garmin Connect platform with your explicit consent.</p>
+
+                <div class="highlight-box">
+                    <strong>We do not collect</strong> your real name (unless you provide it), email address (except for Garmin login if you connect your account), location data, payment card details, or any data from other apps on your device.
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>3. How We Use Your Data</h2>
+                <p>Your data is used exclusively to:</p>
+                <ul>
+                    <li>Calculate your Mental Readiness Index (MRI) and provide personalized training recommendations</li>
+                    <li>Generate weekly reports with trends and insights</li>
+                    <li>Train a personal machine learning model that adapts MRI weights to your individual patterns</li>
+                    <li>Compute correlations between your mental state and physiological metrics</li>
+                    <li>Generate AI-powered text analysis of your weekly progress</li>
+                    <li>Send scheduled reminders and notifications you have configured</li>
+                </ul>
+                <p>We do not sell, rent, or share your personal data with third parties for marketing or advertising purposes.</p>
+            </div>
+
+            <div class="section">
+                <h2>4. Third-Party Services</h2>
+                <p><strong>Telegram</strong> — the bot operates on the Telegram platform. Your interactions are subject to <a href="https://telegram.org/privacy" target="_blank">Telegram's Privacy Policy</a>.</p>
+                <p><strong>Garmin Connect</strong> — if you connect your Garmin account, health data is fetched from Garmin's servers. Your Garmin credentials are stored encrypted on our server and used solely to authenticate API requests. See <a href="https://www.garmin.com/en-US/privacy/global/" target="_blank">Garmin's Privacy Policy</a>.</p>
+                <p><strong>AI text generation</strong> — weekly AI reports are generated via the OpenRouter API. Only anonymized, aggregated weekly statistics are sent to the AI model (no personal identifiers, no raw check-in text, no Garmin credentials).</p>
+                <p><strong>Payment processing</strong> — premium subscriptions are processed through Telegram Stars, Telegram's native payment system. We do not process or store any payment card information.</p>
+            </div>
+
+            <div class="section">
+                <h2>5. Data Storage and Security</h2>
+                <p>Your data is stored on a dedicated server (Oracle Cloud, EU region) in a PostgreSQL database. We implement the following security measures:</p>
+                <ul>
+                    <li>Database access is restricted to the application only (no public access)</li>
+                    <li>Garmin credentials are stored separately with restricted access</li>
+                    <li>All communication between the bot and Telegram uses TLS encryption</li>
+                    <li>Server access is limited to SSH key authentication</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>6. Data Retention</h2>
+                <p>Your data is retained for as long as you use the service. Check-in history is kept to provide long-term trend analysis and to train your personal model.</p>
+                <p>If you stop using the bot, your data remains on the server. You may request deletion at any time (see Section 8).</p>
+            </div>
+
+            <div class="section">
+                <h2>7. Personal ML Model</h2>
+                <p>Menteora trains a personal machine learning model using your check-in and Garmin data. This model runs exclusively on our server, is associated only with your account, and is used solely to improve the accuracy of your MRI calculation. Your model is never shared with other users or third parties.</p>
+            </div>
+
+            <div class="section">
+                <h2>8. Your Rights</h2>
+                <p>You have the right to:</p>
+                <ul>
+                    <li><strong>Access</strong> — request a copy of all data we hold about you</li>
+                    <li><strong>Correction</strong> — request correction of inaccurate data</li>
+                    <li><strong>Deletion</strong> — request permanent deletion of all your data</li>
+                    <li><strong>Disconnect</strong> — disconnect your Garmin account at any time via the /garmin command</li>
+                    <li><strong>Export</strong> — request your data in a machine-readable format</li>
+                </ul>
+                <p>To exercise any of these rights, contact us at the email below. We will respond within 30 days.</p>
+            </div>
+
+            <div class="section">
+                <h2>9. Children's Privacy</h2>
+                <p>Menteora is not intended for use by anyone under the age of 16. We do not knowingly collect data from minors. If we learn that we have collected data from a person under 16, we will delete it promptly.</p>
+            </div>
+
+            <div class="section">
+                <h2>10. Changes to This Policy</h2>
+                <p>We may update this policy from time to time. Significant changes will be communicated through the bot. The "Effective date" at the top indicates when the policy was last revised.</p>
+            </div>
+
+            <div class="section">
+                <h2>11. Contact</h2>
+                <div class="contact-card">
+                    <p><strong>Menteora</strong></p>
+                    <p>Sergei Vesnin</p>
+                    <p>Email: <a href="mailto:vesninrunner@gmail.com">vesninrunner@gmail.com</a></p>
+                    <p>Telegram: <a href="https://t.me/MenteoraBot">@MenteoraBot</a></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- TERMS OF SERVICE -->
+        <div id="terms" class="page">
+            <h1>Terms of Service</h1>
+            <p class="effective-date">Effective date: March 16, 2026</p>
+            <p class="intro">By using the Menteora Telegram bot, you agree to the following terms.</p>
+
+            <div class="section">
+                <h2>1. The Service</h2>
+                <p>Menteora is a Telegram bot that helps runners track their mental readiness for training through daily check-ins, integration with Garmin wearable data, and AI-powered insights. The service is provided "as is" by Sergei Vesnin (sole proprietor).</p>
+            </div>
+
+            <div class="section">
+                <h2>2. Not Medical Advice</h2>
+                <div class="highlight-box">
+                    Menteora is a wellness and self-tracking tool, <strong>not a medical device</strong>. The Mental Readiness Index, recommendations, forecasts, and AI-generated insights are informational only and do not constitute medical, psychological, or professional training advice. Always consult a qualified healthcare professional before making decisions about your health or training program.
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>3. Eligibility</h2>
+                <p>You must be at least 16 years old to use Menteora. By using the bot, you confirm that you meet this requirement.</p>
+            </div>
+
+            <div class="section">
+                <h2>4. Your Account</h2>
+                <p>Your Menteora account is linked to your Telegram account. You are responsible for maintaining the security of your Telegram account. Do not share your Garmin login credentials with anyone other than through the bot's secure connection flow.</p>
+            </div>
+
+            <div class="section">
+                <h2>5. Premium Subscription</h2>
+                <p>Menteora offers a premium subscription through Telegram Stars. By subscribing, you agree to the subscription terms presented at the time of purchase. Subscriptions auto-renew every 30 days. You can cancel at any time through Telegram's subscription management.</p>
+                <p>Free features remain available without a subscription and will not be removed or degraded to encourage upgrades.</p>
+            </div>
+
+            <div class="section">
+                <h2>6. Acceptable Use</h2>
+                <p>You agree not to:</p>
+                <ul>
+                    <li>Use the bot to store or transmit harmful, illegal, or offensive content</li>
+                    <li>Attempt to access other users' data or interfere with the service</li>
+                    <li>Use automated tools to interact with the bot at scale</li>
+                    <li>Reverse-engineer or exploit the bot's systems</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>7. Data and Privacy</h2>
+                <p>Your use of Menteora is also governed by our <a href="#" onclick="showPage('privacy', document.querySelector('nav a')); return false;">Privacy Policy</a>, which describes how we collect, use, and protect your data.</p>
+            </div>
+
+            <div class="section">
+                <h2>8. Limitation of Liability</h2>
+                <p>To the maximum extent permitted by law, Menteora and its operator shall not be liable for any indirect, incidental, or consequential damages arising from your use of the service. This includes, but is not limited to, injuries sustained during training, decisions made based on the bot's recommendations, or data loss.</p>
+            </div>
+
+            <div class="section">
+                <h2>9. Service Availability</h2>
+                <p>We aim to keep Menteora available at all times but do not guarantee uninterrupted service. Maintenance, updates, or unforeseen issues may cause temporary downtime. We will notify users of planned maintenance when possible.</p>
+            </div>
+
+            <div class="section">
+                <h2>10. Changes to Terms</h2>
+                <p>We may update these terms from time to time. Continued use of the bot after changes are communicated constitutes acceptance of the updated terms.</p>
+            </div>
+
+            <div class="section">
+                <h2>11. Contact</h2>
+                <div class="contact-card">
+                    <p><strong>Menteora</strong></p>
+                    <p>Sergei Vesnin</p>
+                    <p>Email: <a href="mailto:vesninrunner@gmail.com">vesninrunner@gmail.com</a></p>
+                    <p>Telegram: <a href="https://t.me/MenteoraBot">@MenteoraBot</a></p>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            &copy; 2026 Menteora. All rights reserved.
+        </footer>
+    </div>
+
+    <script>
+        function showPage(pageId, clickedLink) {
+            document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+            document.querySelectorAll('nav a').forEach(a => a.classList.remove('active'));
+            document.getElementById(pageId).classList.add('active');
+            clickedLink.classList.add('active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Handle direct hash links
+        if (window.location.hash === '#terms') {
+            showPage('terms', document.querySelectorAll('nav a')[1]);
+        }
+    </script>
+</body>
+</html>
